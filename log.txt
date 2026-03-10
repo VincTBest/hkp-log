@@ -1,0 +1,101 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+Vulkan 1.4.303 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2070
+
+SCRIPT ERROR: Attempt to call function 'get_as_text' in base 'null instance' on a null instance.
+          at: read_save (res://scripts/savestate.gd:43)
+          GDScript backtrace (most recent call first):
+              [0] read_save (res://scripts/savestate.gd:43)
+              [1] @implicit_new (res://scripts/savestate.gd:83)
+SCRIPT ERROR: Invalid access to property or key 'donuts' on a base object of type 'Nil'.
+          at: @implicit_new (res://scripts/savestate.gd:83)
+          GDScript backtrace (most recent call first):
+              [0] @implicit_new (res://scripts/savestate.gd:83)
+SCRIPT ERROR: Attempt to call function 'get_as_text' in base 'null instance' on a null instance.
+          at: read_save (res://scripts/savestate.gd:43)
+          GDScript backtrace (most recent call first):
+              [0] read_save (res://scripts/savestate.gd:43)
+              [1] @implicit_new (res://scripts/savestate.gd:83)
+SCRIPT ERROR: Invalid access to property or key 'donuts' on a base object of type 'Nil'.
+          at: @implicit_new (res://scripts/savestate.gd:83)
+          GDScript backtrace (most recent call first):
+              [0] @implicit_new (res://scripts/savestate.gd:83)
+SCRIPT ERROR: Attempt to call function 'get_as_text' in base 'null instance' on a null instance.
+          at: read_save (res://scripts/savestate.gd:43)
+          GDScript backtrace (most recent call first):
+              [0] read_save (res://scripts/savestate.gd:43)
+              [1] _ready (res://scripts/scene_loader.gd:17)
+<null>
+SCRIPT ERROR: Invalid access to property or key 'savedroom' on a base object of type 'Nil'.
+          at: _ready (res://scripts/scene_loader.gd:19)
+          GDScript backtrace (most recent call first):
+              [0] _ready (res://scripts/scene_loader.gd:19)
+ERROR: Node not found: "SunkenMireTheme" (relative to "/root/Constants").
+   at: (scene/main/node.cpp:1963)
+   GDScript backtrace (most recent call first):
+       [0] @implicit_ready (res://scripts/constants.gd:20)
+SCRIPT ERROR: Attempt to call function 'get_as_text' in base 'null instance' on a null instance.
+          at: read_save (res://scripts/savestate.gd:43)
+          GDScript backtrace (most recent call first):
+              [0] read_save (res://scripts/savestate.gd:43)
+              [1] _ready (res://scripts/constants.gd:28)
+SCRIPT ERROR: Invalid access to property or key 'maxhp' on a base object of type 'Nil'.
+          at: _ready (res://scripts/constants.gd:28)
+          GDScript backtrace (most recent call first):
+              [0] _ready (res://scripts/constants.gd:28)
+SCRIPT ERROR: Attempt to call function 'get_as_text' in base 'null instance' on a null instance.
+          at: read_save (res://scripts/savestate.gd:43)
+          GDScript backtrace (most recent call first):
+              [0] read_save (res://scripts/savestate.gd:43)
+              [1] _ready (res://scripts/savestate.gd:59)
+SCRIPT ERROR: Invalid access to property or key 'cocoonroom' on a base object of type 'Nil'.
+          at: _ready (res://scripts/savestate.gd:59)
+          GDScript backtrace (most recent call first):
+              [0] _ready (res://scripts/savestate.gd:59)
+SCRIPT ERROR: Attempt to call function 'get_as_text' in base 'null instance' on a null instance.
+          at: read_save (res://scripts/savestate.gd:43)
+          GDScript backtrace (most recent call first):
+              [0] read_save (res://scripts/savestate.gd:43)
+              [1] _ready (res://scripts/savestate.gd:59)
+SCRIPT ERROR: Invalid access to property or key 'cocoonroom' on a base object of type 'Nil'.
+          at: _ready (res://scripts/savestate.gd:59)
+          GDScript backtrace (most recent call first):
+              [0] _ready (res://scripts/savestate.gd:59)
+SCRIPT ERROR: Attempt to call function 'get_as_text' in base 'null instance' on a null instance.
+          at: read_save (res://scripts/savestate.gd:43)
+          GDScript backtrace (most recent call first):
+              [0] read_save (res://scripts/savestate.gd:43)
+              [1] _ready (res://scripts/constants.gd:28)
+SCRIPT ERROR: Invalid access to property or key 'maxhp' on a base object of type 'Nil'.
+          at: _ready (res://scripts/constants.gd:28)
+          GDScript backtrace (most recent call first):
+              [0] _ready (res://scripts/constants.gd:28)
+SCRIPT ERROR: Attempt to call function 'get_as_text' in base 'null instance' on a null instance.
+          at: read_save (res://scripts/savestate.gd:43)
+          GDScript backtrace (most recent call first):
+              [0] read_save (res://scripts/savestate.gd:43)
+              [1] _ready (res://scripts/scene_loader.gd:17)
+<null>
+SCRIPT ERROR: Invalid access to property or key 'savedroom' on a base object of type 'Nil'.
+          at: _ready (res://scripts/scene_loader.gd:19)
+          GDScript backtrace (most recent call first):
+              [0] _ready (res://scripts/scene_loader.gd:19)
+SCRIPT ERROR: Attempt to call function 'get_as_text' in base 'null instance' on a null instance.
+          at: read_save (res://scripts/savestate.gd:43)
+          GDScript backtrace (most recent call first):
+              [0] read_save (res://scripts/savestate.gd:43)
+              [1] save_all (res://scripts/savestate.gd:14)
+              [2] re_enter (res://scripts/scene_loader.gd:93)
+              [3] _on_pressed (res://scripts/worldscripts/button.gd:14)
+I'm saving everything right now, don't disturb me - SaveState
+SCRIPT ERROR: Invalid assignment of property or key 'donuts' with value of type 'int' on a base object of type 'Nil'.
+          at: save_all (res://scripts/savestate.gd:17)
+          GDScript backtrace (most recent call first):
+              [0] save_all (res://scripts/savestate.gd:17)
+              [1] re_enter (res://scripts/scene_loader.gd:93)
+              [2] _on_pressed (res://scripts/worldscripts/button.gd:14)
+re-entering the scene!
+
+SCRIPT ERROR: Invalid call. Nonexistent function 'free' in base 'Nil'.
+          at: _deferred_goto_scene (res://scripts/scene_loader.gd:54)
+          GDScript backtrace (most recent call first):
+              [0] _deferred_goto_scene (res://scripts/scene_loader.gd:54)
